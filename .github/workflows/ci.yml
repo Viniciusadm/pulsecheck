@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: shivammathur/setup-php@2.40.0
+      - uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           extensions: pdo_pgsql, intl, pcntl, redis
@@ -109,7 +109,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: shivammathur/setup-php@2.40.0
+      - uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           extensions: pdo_pgsql, intl, pcntl, redis
